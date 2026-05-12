@@ -1,0 +1,182 @@
+:root {
+	--gren-gray-scale-900: #002603;
+	--gren-gray-scale-800: #173b1a;
+	--gren-gray-scale-700: #2b572e;
+	--gren-gray-scale-600: #406b42;
+	--gren-gray-scale-500: #618062;
+	--gren-gray-scale-400: #7a997c;
+	--gren-gray-scale-300: #96b297;
+	--gren-gray-scale-200: #b4ccb4;
+	--gren-gray-scale-100: #dae5da;
+	--gren-gray-scale-50: #edf2ee;
+	--gray-scale-gray-–-900: #1a1a1a;
+	--gray-scale-gray-–-800: #333;
+	--gray-scale-gray-–-700: #4d4d4d;
+	--gray-scale-gray-–-600: #666;
+	--gray-scale-gray-–-500: #808080;
+	--gray-scale-gray-–-400: #999;
+	--gray-scale-gray-–-300: #b3b3b3;
+	--gray-scale-gray-–-200: #ccc;
+	--gray-scale-gray-–-100: #e6e6e6;
+	--gray-scale-gray-–-50: #f2f2f2;
+	--gray-scale-white: #fff;
+	--branding-success-bright: #84d187;
+	--branding-success: #00b207;
+	--branding-success-dark: #2c742f;
+	--branding-warning: #ff8a00;
+	--branding-error: #ea4b48;
+}
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "Segoe Script", sans-serif;
+  --third-family: "Dancing Script", sans-serif;
+}
+body{
+    font-family: var(--font-family);
+}
+
+
+/* HEADER START */
+.container{
+    width: 100%;
+    max-width: 1320px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+#header{
+    background: #1A1A1A;
+    padding: 12px 0;
+	
+}
+
+#header .header-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header .location{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--gray-scale-gray-–-300)
+}
+#header .location iconify-icon{
+    font-size: 22px;
+	margin-left: 45px;
+}
+
+#header .header-right{
+    display: flex;
+    align-items: center;
+	margin-right: 45px;
+    gap: 12px;
+    color: var(--gray-scale-gray-–-300)	
+}
+
+
+#header .header-right a{
+    color: var(--gray-scale-gray-–-300)
+    text-decoration: none;
+    font-size: 16px;	
+}
+#header .header-right span{
+    color: #999;
+    font-size: 12px;
+}
+
+#header select{
+    background: transparent;
+    border: none;
+    color: var(--gray-scale-gray-–-300)
+    outline: none;
+}
+/* HEADER END */
+/* *NAVIGATION START */
+#nav{
+    display: flex;
+    align-items: center;
+    margin: auto;
+}
+
+#nav form input{
+    padding: 12px 44px;
+    outline: none;
+    border: 1px solid var(--gray-scale-gray-–-200);
+    border-radius:6px 0 0 6px;
+}
+#nav form{
+position: relative;
+display: flex;
+}
+#nav form span{
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    line-height: 0;
+    color:#000000;
+} 
+#nav form button{
+    background-color: var(--branding-success);
+    color: var(--gray-scale-white);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 0 6px 6px 0;
+}
+#nav .search_box{
+ display: flex;
+ justify-content: center;
+
+}
+#nav .cart_parent{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+}
+#nav .cart_child_parent{
+display: flex;
+align-items: center;
+gap: 12px;
+}
+#nav .cart_parent span{
+    line-height: 0;
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--font-family);
+
+}
+
+#nav .cart_child_parent small {
+background-color: #00b207;
+height: 18px;
+width: 18px;
+display: inline-flex;
+border-radius: 50%;
+color: white;
+display: flex;
+align-items: center;
+justify-self: center;
+position: absolute;
+top: 75px;
+right: 247px;
+}
+#nav .first{
+    position: relative;
+}
+#nav .first::after{
+    content: "";
+    position: absolute;
+    padding: 1px solid;
+    width: 1px;
+    height: 100%;
+    background-color: #002603;
+    right: -15px;
+    opacity: 0.5;
+    
+}
+
+
+/* *NAVIGATION END */

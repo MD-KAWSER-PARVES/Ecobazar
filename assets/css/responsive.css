@@ -1,0 +1,23 @@
+@media (max-width: 767.98px) { 
+    /* *Header Styles Start */
+
+    header .header-top  {
+        display: none;
+    }   
+
+    /* Nav Bar */
+
+    #nav {
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    }
+
+    #nav .search-box, #nav .cart {
+        display: none;
+    }
+
+    /* Nav Bar end */
+
+
+
+      /* *Header Styles End */
+}
